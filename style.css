@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 100%;
+    height: auto;
+    margin: 50px;
+}
+.accordion {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    /* background-color: #f0f0f0; */
+    display: flex !important;
+    flex-direction: column;
+    border-radius: 20px;
+}
+.accordion-header {
+    width: 100%;
+    height: auto;
+}
+.accordion-item {
+    width: 100%;
+    height: fit-content !important;
+    padding: 0;
+    margin-bottom: 20px;
+    background-color: #ffffff !important;
+}
+.accordion-button {
+    width: 100%;
+    height: auto;
+    background-color: #646464;
+    cursor: pointer;
+    border: none;
+    padding: 20px;
+    font-size: 20px;
+    color: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.accordion-body {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-top: 10px;
+    border: 1px solid #d6d5d5;
+    display: none;
+}
+.accordion-body.active {
+    display: block;
+}
